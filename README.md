@@ -47,6 +47,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0538-convert-bst-to-greater-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0538-convert-bst-to-greater-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -90,6 +91,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0200-number-of-islands](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0200-number-of-islands/) | Medium |
 | [0322-coin-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0322-coin-change/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -402,11 +404,21 @@ A collection of LeetCode solutions for DSA practice.
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
