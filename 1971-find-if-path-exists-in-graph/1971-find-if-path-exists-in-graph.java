@@ -1,5 +1,5 @@
 class Solution {
-    public boolean validPath(int n, int[][] edges, int source, int destination) {
+   public boolean validPath(int n, int[][] edges, int source, int destination) {
         List<List<Integer>> adj = new ArrayList<>();
         boolean[] visited = new boolean[n];
         for (int i = 0; i < n; i++) {
@@ -11,22 +11,16 @@ class Solution {
             adj.get(a).add(b);
             adj.get(b).add(a);
         }
-        bfs(source, visited, adj);
+        dfs(source, visited, adj);
 
         return visited[destination];
     }
 
-    private void bfs(int source, boolean[] visited, List<List<Integer>> adj) {
-        Queue<Integer> q = new LinkedList<>();
-        q.add(source);
+    private void dfs(int source, boolean[] visited, List<List<Integer>> adj) {
         visited[source] = true;
-        while (q.size() > 0) {
-            int front = q.remove();
-            for (int ele : adj.get(front)) {
-                if (!visited[ele]) {
-                    visited[ele] = true;
-                    q.add(ele);
-                }
+        for (int ele : adj.get(source)) {
+            if (!visited[ele]) {
+                dfs(ele, visited, adj);
             }
         }
     }
