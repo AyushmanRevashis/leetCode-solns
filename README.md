@@ -50,6 +50,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0543-diameter-of-binary-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -96,6 +97,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0322-coin-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0322-coin-change/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -417,6 +419,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0210-course-schedule-ii](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Coloring
@@ -432,8 +435,17 @@ A collection of LeetCode solutions for DSA practice.
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0210-course-schedule-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0207-course-schedule/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
