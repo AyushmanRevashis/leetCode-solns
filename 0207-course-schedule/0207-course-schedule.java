@@ -1,33 +1,38 @@
 class Solution {
-     public boolean canFinish(int numCourses, int[][] prerequisites) {
+    static boolean ans;
+
+    public boolean canFinish(int numCourses, int[][] prerequisites) {
         List<List<Integer>> adj = new LinkedList<>();
+        ans = true;
         for (int i = 0; i < numCourses; i++) {
             adj.add(new ArrayList<>());
         }
-        int[] inDeg = new int[numCourses];
         for (int[] ele : prerequisites) {
             adj.get(ele[1]).add(ele[0]);
-            inDeg[ele[0]]++;
         }
-        Queue<Integer> q = new LinkedList<>();
-        List<Integer> ans = new LinkedList<>();
+        boolean[] vis = new boolean[numCourses];
+        boolean[] path = new boolean[numCourses];
         for (int i = 0; i < numCourses; i++) {
-            if (inDeg[i] == 0) {
-                q.add(i);
+            if (!vis[i]) {
+                dfs(i, vis, adj, path);
             }
         }
-        while (q.size() > 0) {
-            int u = q.remove();
-            ans.add(u);
-            for (int ele : adj.get(u)) {
-                inDeg[ele]--;
-                if (inDeg[ele] == 0) {
-                    q.add(ele);
-                }
+        return ans;
+
+    }
+
+    private void dfs(int start, boolean[] vis, List<List<Integer>> adj, boolean[] path) {
+        vis[start] = true;
+        path[start] = true;
+        for (int ele : adj.get(start)) {
+            if (path[ele]) {
+                ans = false;
+                return;
             }
-
+            if (!vis[ele] && !path[ele]) {
+                dfs(ele, vis, adj, path);
+            }
         }
-
-        return ans.size() == numCourses;
+        path[start] = false;
     }
 }
