@@ -49,6 +49,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0538-convert-bst-to-greater-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0538-convert-bst-to-greater-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
@@ -96,6 +97,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0210-course-schedule-ii](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0210-course-schedule-ii/) | Medium |
 | [0322-coin-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0322-coin-change/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
@@ -259,6 +261,7 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0295-find-median-from-data-stream](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -418,6 +421,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0207-course-schedule](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
@@ -448,4 +452,12 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
