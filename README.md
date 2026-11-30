@@ -179,6 +179,7 @@ A collection of LeetCode solutions for DSA practice.
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -263,6 +264,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0295-find-median-from-data-stream](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -425,6 +427,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Coloring
 | Problem Name | Difficulty |
@@ -456,8 +459,10 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
 <!---LeetCode Topics End-->
