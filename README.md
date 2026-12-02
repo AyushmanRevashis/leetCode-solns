@@ -54,6 +54,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -102,6 +103,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0802-find-eventual-safe-states](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0841-keys-and-rooms/) | Medium |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -180,6 +182,7 @@ A collection of LeetCode solutions for DSA practice.
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -221,6 +224,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0938-range-sum-of-bst](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -265,6 +269,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -351,6 +356,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0200-number-of-islands](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0200-number-of-islands/) | Medium |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -416,6 +422,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0200-number-of-islands](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -465,4 +472,5 @@ A collection of LeetCode solutions for DSA practice.
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
 <!---LeetCode Topics End-->
