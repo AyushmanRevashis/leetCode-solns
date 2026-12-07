@@ -49,6 +49,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0538-convert-bst-to-greater-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0538-convert-bst-to-greater-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -99,6 +100,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0210-course-schedule-ii](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0210-course-schedule-ii/) | Medium |
 | [0322-coin-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0322-coin-change/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -427,6 +429,7 @@ A collection of LeetCode solutions for DSA practice.
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -437,6 +440,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0207-course-schedule](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
