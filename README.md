@@ -171,6 +171,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0189-rotate-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0200-number-of-islands/) | Medium |
+| [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
 | [0260-single-number-iii](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0260-single-number-iii/) | Medium |
 | [0283-move-zeroes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0283-move-zeroes/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -258,6 +259,7 @@ A collection of LeetCode solutions for DSA practice.
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0062-unique-paths/) | Medium |
 | [0189-rotate-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0189-rotate-array/) | Medium |
+| [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
 | [0231-power-of-two](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0342-power-of-four/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
@@ -540,4 +542,24 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
