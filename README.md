@@ -161,6 +161,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0051-n-queens](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0053-maximum-subarray/) | Medium |
 | [0064-minimum-path-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0064-minimum-path-sum/) | Medium |
+| [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0078-subsets/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -241,6 +242,7 @@ A collection of LeetCode solutions for DSA practice.
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0061-rotate-list](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0061-rotate-list/) | Medium |
+| [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0189-rotate-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0189-rotate-array/) | Medium |
@@ -268,6 +270,7 @@ A collection of LeetCode solutions for DSA practice.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0169-majority-element/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
@@ -529,4 +532,12 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0169-majority-element/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
