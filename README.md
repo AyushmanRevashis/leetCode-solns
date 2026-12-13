@@ -180,6 +180,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0494-target-sum/) | Medium |
+| [0560-subarray-sum-equals-k](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0682-baseball-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0704-binary-search/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -206,6 +207,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0141-linked-list-cycle](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0169-majority-element/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 ## Divide and Conquer
@@ -562,4 +564,8 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0560-subarray-sum-equals-k/) | Medium |
 <!---LeetCode Topics End-->
