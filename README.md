@@ -183,6 +183,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0560-subarray-sum-equals-k](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0682-baseball-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0704-binary-search/) | Easy |
+| [0724-find-pivot-index](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0724-find-pivot-index/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -568,4 +569,5 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0724-find-pivot-index/) | Easy |
 <!---LeetCode Topics End-->
