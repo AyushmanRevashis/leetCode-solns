@@ -338,6 +338,7 @@ A collection of LeetCode solutions for DSA practice.
 | [1092-shortest-common-supersequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
+| [1529-minimum-suffix-flips](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1529-minimum-suffix-flips/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -371,6 +372,7 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
+| [1529-minimum-suffix-flips](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1529-minimum-suffix-flips/) | Medium |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
