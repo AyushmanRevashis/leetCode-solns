@@ -187,6 +187,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0704-binary-search](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0724-find-pivot-index/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0860-lemonade-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0860-lemonade-change/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -375,6 +376,7 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
+| [0860-lemonade-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0860-lemonade-change/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [1529-minimum-suffix-flips](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1529-minimum-suffix-flips/) | Medium |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
