@@ -179,6 +179,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0494-target-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0494-target-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -254,6 +255,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0234-palindrome-linked-list](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0283-move-zeroes/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -282,6 +284,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0295-find-median-from-data-stream](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Heap (Priority Queue)
@@ -371,6 +374,7 @@ A collection of LeetCode solutions for DSA practice.
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [1529-minimum-suffix-flips](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1529-minimum-suffix-flips/) | Medium |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
@@ -546,6 +550,7 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
+| [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
