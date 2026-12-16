@@ -160,6 +160,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0046-permutations](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0055-jump-game/) | Medium |
 | [0064-minimum-path-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0064-minimum-path-sum/) | Medium |
 | [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0078-subsets/) | Medium |
@@ -375,6 +376,7 @@ A collection of LeetCode solutions for DSA practice.
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0860-lemonade-change/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
@@ -394,6 +396,7 @@ A collection of LeetCode solutions for DSA practice.
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0053-maximum-subarray](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0062-unique-paths/) | Medium |
 | [0064-minimum-path-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0064-minimum-path-sum/) | Medium |
 | [0072-edit-distance](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0072-edit-distance/) | Medium |
