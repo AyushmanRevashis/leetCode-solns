@@ -124,6 +124,7 @@ A collection of LeetCode solutions for DSA practice.
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0061-rotate-list](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
@@ -265,6 +266,7 @@ A collection of LeetCode solutions for DSA practice.
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0002-add-two-numbers/) | Medium |
 | [0062-unique-paths](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0062-unique-paths/) | Medium |
 | [0189-rotate-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0204-count-primes/) | Medium |
@@ -316,6 +318,7 @@ A collection of LeetCode solutions for DSA practice.
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0231-power-of-two](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0234-palindrome-linked-list/) | Easy |
