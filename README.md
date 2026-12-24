@@ -181,6 +181,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0494-target-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0494-target-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -288,6 +289,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0295-find-median-from-data-stream](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -380,6 +382,7 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0055-jump-game/) | Medium |
+| [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0860-lemonade-change/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
@@ -409,6 +412,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0494-target-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0494-target-sum/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
