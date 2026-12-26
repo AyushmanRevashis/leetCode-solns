@@ -162,6 +162,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0051-n-queens](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0055-jump-game/) | Medium |
+| [0057-insert-interval](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0057-insert-interval/) | Medium |
 | [0064-minimum-path-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0064-minimum-path-sum/) | Medium |
 | [0075-sort-colors](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0078-subsets/) | Medium |
