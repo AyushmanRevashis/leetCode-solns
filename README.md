@@ -145,6 +145,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0225-implement-stack-using-queues](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0678-valid-parenthesis-string](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0682-baseball-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0682-baseball-game/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -346,6 +347,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0038-count-and-say](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0038-count-and-say/) | Medium |
 | [0072-edit-distance](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0072-edit-distance/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0516-longest-palindromic-subsequence/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1092-shortest-common-supersequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
@@ -354,6 +356,7 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0020-valid-parentheses/) | Easy |
+| [0678-valid-parenthesis-string](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0678-valid-parenthesis-string/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -385,6 +388,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0055-jump-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0055-jump-game/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
+| [0678-valid-parenthesis-string](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0860-lemonade-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0860-lemonade-change/) | Easy |
 | [0861-score-after-flipping-matrix](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0861-score-after-flipping-matrix/) | Medium |
 | [1529-minimum-suffix-flips](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1529-minimum-suffix-flips/) | Medium |
@@ -416,6 +420,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0494-target-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0494-target-sum/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0516-longest-palindromic-subsequence/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1092-shortest-common-supersequence](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/1092-shortest-common-supersequence/) | Hard |
