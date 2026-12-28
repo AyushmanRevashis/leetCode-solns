@@ -1,30 +1,29 @@
 class Solution {
      public int candy(int[] ratings) {
         int n = ratings.length;
-        int[] left = new int[n];
-        int[] right = new int[n];
-        int[] ans = new int[n];
-        int ansSum = 0;
-        Arrays.fill(left, 1);
-        Arrays.fill(right, 1);
-        for (int i = 1; i < n; i++) {
-            if (ratings[i] > ratings[i - 1]) {
-                left[i] = left[i - 1] + 1;
-            } else {
-                left[i] = 1;
+        int sum = 1, i = 1;
+        while (i < n) {
+            if (ratings[i] == ratings[i - 1]) {
+                sum++;
+                i++;
+                continue;
+            }
+            int peak = 1;
+            while (i < n && ratings[i] > ratings[i - 1]) {
+                peak++;
+                sum += peak;
+                i++;
+            }
+            int down = 1;
+            while (i < n && ratings[i] < ratings[i - 1]) {
+                sum += down;
+                down++;
+                i++;
+            }
+            if (down > peak) {
+                sum += (down - peak);
             }
         }
-        for (int i = n - 2; i >= 0; i--) {
-            if (ratings[i] > ratings[i + 1]) {
-                right[i] = right[i + 1] + 1;
-            } else {
-                right[i] = 1;
-            }
-        }
-        for (int i = 0; i < n; i++) {
-            ans[i] = Math.max(right[i], left[i]);
-            ansSum += ans[i];
-        }
-        return ansSum;
+        return sum;
     }
 }
