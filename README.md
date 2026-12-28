@@ -170,6 +170,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0135-candy](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0135-candy/) | Hard |
 | [0136-single-number](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0189-rotate-array/) | Medium |
@@ -386,6 +387,7 @@ A collection of LeetCode solutions for DSA practice.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0055-jump-game/) | Medium |
+| [0135-candy](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0135-candy/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0678-valid-parenthesis-string/) | Medium |
