@@ -184,6 +184,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0322-coin-change](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0322-coin-change/) | Medium |
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0414-third-maximum-number](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0414-third-maximum-number/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
@@ -294,6 +295,7 @@ A collection of LeetCode solutions for DSA practice.
 | [0295-find-median-from-data-stream](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0414-third-maximum-number](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0414-third-maximum-number/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0455-assign-cookies/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/AyushmanRevashis/leetCode-solns/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
